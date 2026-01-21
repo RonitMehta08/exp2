@@ -54,8 +54,6 @@ Lists are widely used for storing and manipulating grouped data efficiently in P
 **Output**
 ['apple', 'orange', 'cherry']
 
-yaml
-Copy code
 
 ---
 
@@ -68,8 +66,6 @@ Copy code
 [2, 2.5, True, 'ronit']
 4
 
-yaml
-Copy code
 
 ---
 
@@ -86,9 +82,6 @@ apple
 cherry
 ['apple', 'orange', 'cherry', 'banana']
 
-yaml
-Copy code
-
 ---
 
 ### Cell 6 – Insert Operation
@@ -98,8 +91,6 @@ Copy code
 **Output**
 ['apple', 'banana', 'orange', 'cherry']
 
-yaml
-Copy code
 
 ---
 
@@ -110,8 +101,6 @@ Copy code
 **Output**
 ['apple', 'banana', 'cherry']
 
-yaml
-Copy code
 
 ---
 
@@ -124,8 +113,6 @@ Copy code
 **Output**
 ['apple', 'orange', 'cherry', 'mango', 'pineapple', 'banana']
 
-pgsql
-Copy code
 
 ---
 
@@ -138,9 +125,6 @@ Copy code
 ['cherry', 'kiwi', 'mango']
 ['cherry', 'kiwi', 'mango', 'pineapple', 'banana']
 ['apple', 'orange', 'cherry', 'kiwi']
-
-yaml
-Copy code
 
 ---
 
@@ -155,8 +139,6 @@ Copy code
 ['ronit', 'apoorba', 'rishabh', 'soham']
 ['apoorba', 'rishabh', 'ronit', 'soham']
 
-yaml
-Copy code
 
 ---
 
@@ -171,9 +153,6 @@ Copy code
 44
 59.166666666666664
 [44, 45, 46, 55, 67, 98]
-
-yaml
-Copy code
 
 ---
 
